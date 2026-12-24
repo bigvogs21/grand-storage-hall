@@ -1,35 +1,34 @@
-GRAND STORAGE HALL 112 - TRADING HALL VERSION: FULL MATERIAL LIST
+GRAND STORAGE HALL 112 - FROGLIGHT VERSION: FULL MATERIAL LIST
 
-Counted from "Grand Storage Hall 112 - trading hall.litematic".
+Counted from "Grand Storage Hall 112 - trading hall, froglights.litematic".
 Stacks are 64, or 16 for signs, banners and armor stands. Beds do not stack.
 Chests are counted singly: a double chest is 2.
 
-PART 1: EVERYTHING (both storage floors, armory and trading hall)
+PART 1: EVERYTHING
 
 ITEM                                 COUNT   STACKS
 ----------------------------------------------------------------
 Polished deepslate                   16986   265 stacks + 26
 Deepslate bricks                     16778   262 stacks + 10
 Cobbled deepslate                    16312   254 stacks + 56
-Tuff bricks                          11676   182 stacks + 28
-Deepslate tiles                      10946   171 stacks + 2
+Tuff bricks                          11644   181 stacks + 60
+Deepslate tiles                      10935   170 stacks + 55
 Deepslate tile stairs                 8161   127 stacks + 33
-Spruce planks                         7414   115 stacks + 54
-Stone bricks                          6974   108 stacks + 62
+Spruce planks                         7248   113 stacks + 16
+Stone bricks                          6969   108 stacks + 57
 Polished tuff                         5954   93 stacks + 2
 Cobbled deepslate slab                5103   79 stacks + 47
 Chest                                 4348   67 stacks + 60
 Smooth stone                          3992   62 stacks + 24
-Stone                                 3927   61 stacks + 23
-Polished diorite                      3365   52 stacks + 37
+Stone                                 3925   61 stacks + 21
+Ochre froglight                       3648   57 stacks
+Polished diorite                      3336   52 stacks + 8
 Smooth stone slab                     3293   51 stacks + 29
 Hopper                                3020   47 stacks + 12
 Deepslate tile slab                   2810   43 stacks + 58
 Polished tuff slab                    1960   30 stacks + 40
 Glass                                 1947   30 stacks + 27
 Tuff brick slab                       1901   29 stacks + 45
-Shroomlight                           1848   28 stacks + 56
-Lantern                               1691   26 stacks + 27
 Redstone dust                         1383   21 stacks + 39
 Gray stained glass                    1080   16 stacks + 56
 Chain                                  959   14 stacks + 63
@@ -50,7 +49,7 @@ Deepslate brick stairs                 453   7 stacks + 5
 Redstone torch                         450   7 stacks + 2
 Andesite                               443   6 stacks + 59
 Spruce stairs                          433   6 stacks + 49
-Chiseled deepslate                     416   6 stacks + 32
+Chiseled deepslate                     415   6 stacks + 31
 Stripped spruce wood                   383   5 stacks + 63
 Moss block                             382   5 stacks + 62
 Yellow stained glass                   377   5 stacks + 57
@@ -81,7 +80,6 @@ Barrel                                 112   1 stack + 48
 Magenta concrete                       111   1 stack + 47
 Spruce fence                           100   1 stack + 36
 Flowering azalea                        97   1 stack + 33
-Torch                                   93   1 stack + 29
 Purple wool                             89   1 stack + 25
 Red wool                                88   1 stack + 24
 Yellow wool                             88   1 stack + 24
@@ -123,7 +121,6 @@ Armor stand                             20   1 stack + 4
 Fletching table                         20   20
 Blast furnace                           19   19
 Smithing table                          19   19
-Sea lantern                             18   18
 Cartography table                       17   17
 Cauldron                                17   17
 Cobbled deepslate stairs                16   16
@@ -295,6 +292,8 @@ Sand                                     1   1
 Sandstone                                1   1
 Sandstone slab                           1   1
 Sandstone stairs                         1   1
+Sea lantern                              1   1
+Shroomlight                              1   1
 Slime block                              1   1
 Smooth red sandstone                     1   1
 Smooth sandstone                         1   1
@@ -333,93 +332,23 @@ White terracotta                         1   1
 
 Water source blocks: 201 (flowing water not counted). Cauldrons: 17, only the 2 in the armory hold water.
 
-PART 2: WHAT THE TRADING HALL ADDS ON TOP OF THE ARMORY VERSION
+PART 2: WHAT CHANGES COMPARED WITH THE SHROOMLIGHT AND LANTERN VERSION
 (already included in part 1)
 
-ITEM                                 COUNT   STACKS
-----------------------------------------------------------------
-Deepslate bricks                      6796   106 stacks + 12
-Polished deepslate                    5941   92 stacks + 53
-Tuff bricks                           5896   92 stacks + 8
-Spruce planks                         5323   83 stacks + 11
-Deepslate tiles                       4219   65 stacks + 59
-Cobbled deepslate                     3856   60 stacks + 16
-Polished tuff                         3116   48 stacks + 44
-Deepslate tile stairs                 2620   40 stacks + 60
-Polished tuff slab                    1960   30 stacks + 40
-Tuff brick slab                       1900   29 stacks + 44
-Shroomlight                           1131   17 stacks + 43
-Cobbled deepslate slab                 792   12 stacks + 24
-Spruce slab                            432   6 stacks + 48
-Lantern                                430   6 stacks + 46
-White wool                             320   5 stacks
-White stained glass                    288   4 stacks + 32
-Chest                                  228   3 stacks + 36
-Chiseled deepslate                     224   3 stacks + 32
-Polished diorite                       217   3 stacks + 25
-Spruce fence gate                      212   3 stacks + 20
-Blue stained glass                     208   3 stacks + 16
-Purple stained glass                   208   3 stacks + 16
-Red stained glass                      208   3 stacks + 16
-Yellow stained glass                   208   3 stacks + 16
-Bookshelf                              200   3 stacks + 8
-Chain                                  183   2 stacks + 55
-Dark oak sign                          178   11 stacks + 2
-Deepslate tile slab                    178   2 stacks + 50
-Stripped spruce wood                   167   2 stacks + 39
-Iron bars                              164   2 stacks + 36
-Flower pot                             160   2 stacks + 32
-Spruce fence                           100   1 stack + 36
-Red concrete                            98   1 stack + 34
-Purple wool                             88   1 stack + 24
-Red wool                                87   1 stack + 23
-Yellow wool                             87   1 stack + 23
-Blue wool                               86   1 stack + 22
-Dirt                                    80   1 stack + 16
-Glass                                   80   1 stack + 16
-Stripped birch log                      80   1 stack + 16
-Blue concrete                           71   1 stack + 7
-Purple concrete                         71   1 stack + 7
-Yellow concrete                         68   1 stack + 4
-Deepslate brick stairs                  64   1 stack
-Brown terracotta                        60   60
-Chiseled stone bricks                   60   60
-Dark prismarine                         60   60
-Polished blackstone bricks              60   60
-Lectern                                 50   50
-Polished andesite                       48   48
-Spruce stairs                           48   48
-Green stained glass                     42   42
-Carrot                                  40   40
-Potato                                  40   40
-Allium                                  32   32
-Azure bluet                             32   32
-Blue orchid                             32   32
-Oxeye daisy                             32   32
-Red tulip                               32   32
-Hay block                               24   24
-Polished deepslate stairs               24   24
-Bricks                                  20   20
-Fletching table                         20   20
-Prismarine bricks                       20   20
-Purpur block                            20   20
-Lime stained glass                      19   19
-Blast furnace                           15   15
-Cartography table                       15   15
-Cauldron                                15   15
-Smithing table                          15   15
-Red bed                                 12   12
-Grindstone                              10   10
-Composter                                6   6
-Barrel                                   5   5
-Brewing stand                            5   5
-Stonecutter                              5   5
-Crafting table                           1   1
-Ender chest                              1   1
-Lily pad                                 1   1
-
-Not needed any more: 12 polished deepslate slabs, 90 white concrete, 6 magenta concrete, 9 orange concrete, 6 pink concrete, 6 light blue concrete.
-Extra water source blocks: 1.
+ITEM                                 CHANGE
+-------------------------------------------
+Ochre froglight                       +3648
+Chiseled deepslate                       -1
+Stone                                    -2
+Stone bricks                             -5
+Deepslate tiles                         -11
+Sea lantern                             -17
+Polished diorite                        -29
+Tuff bricks                             -32
+Torch                                   -93
+Spruce planks                          -166
+Lantern                               -1691
+Shroomlight                           -1847
 
 PART 3: FILTER ITEMS
 (go inside the filter hoppers, not counted above, same as the armory version)
