@@ -8,40 +8,40 @@ PART 1: EVERYTHING
 
 ITEM                                 COUNT   STACKS
 ----------------------------------------------------------------
-Polished deepslate                   16986   265 stacks + 26
-Deepslate bricks                     16778   262 stacks + 10
+Polished deepslate                   16757   261 stacks + 53
+Deepslate bricks                     16510   257 stacks + 62
 Cobbled deepslate                    16312   254 stacks + 56
-Tuff bricks                          11644   181 stacks + 60
-Deepslate tiles                      10935   170 stacks + 55
+Tuff bricks                          11752   183 stacks + 40
+Deepslate tiles                      10856   169 stacks + 40
 Deepslate tile stairs                 8161   127 stacks + 33
-Spruce planks                         7193   112 stacks + 25
+Spruce planks                         7202   112 stacks + 34
 Stone bricks                          6969   108 stacks + 57
-Polished tuff                         5954   93 stacks + 2
+Polished tuff                         6050   94 stacks + 34
 Cobbled deepslate slab                5103   79 stacks + 47
-Chest                                 4348   67 stacks + 60
+Chest                                 4280   66 stacks + 56
 Smooth stone                          3992   62 stacks + 24
 Stone                                 3925   61 stacks + 21
-Ochre froglight                       3648   57 stacks
-Polished diorite                      3336   52 stacks + 8
+Ochre froglight                       3559   55 stacks + 39
 Smooth stone slab                     3293   51 stacks + 29
+Polished diorite                      3119   48 stacks + 47
 Hopper                                3020   47 stacks + 12
-Deepslate tile slab                   2810   43 stacks + 58
+Deepslate tile slab                   2632   41 stacks + 8
 Polished tuff slab                    1960   30 stacks + 40
-Glass                                 1947   30 stacks + 27
 Tuff brick slab                       1901   29 stacks + 45
+Glass                                 1867   29 stacks + 11
 Redstone dust                         1383   21 stacks + 39
 Gray stained glass                    1080   16 stacks + 56
-Chain                                  959   14 stacks + 63
+Chain                                  896   14 stacks
 White stained glass                    853   13 stacks + 21
 Mud                                    742   11 stacks + 38
 Red stained glass                      738   11 stacks + 34
 Purple stained glass                   626   9 stacks + 50
 Light blue stained glass               583   9 stacks + 7
 Light gray stained glass               558   8 stacks + 46
-Spruce slab                            558   8 stacks + 46
 Magenta stained glass                  557   8 stacks + 45
 Comparator                             500   7 stacks + 52
 Blue stained glass                     485   7 stacks + 37
+Spruce slab                            478   7 stacks + 30
 Cracked deepslate bricks               470   7 stacks + 22
 Repeater                               463   7 stacks + 15
 Polished andesite                      460   7 stacks + 12
@@ -49,44 +49,42 @@ Deepslate brick stairs                 453   7 stacks + 5
 Redstone torch                         450   7 stacks + 2
 Andesite                               443   6 stacks + 59
 Spruce stairs                          433   6 stacks + 49
-Chiseled deepslate                     415   6 stacks + 31
-Stripped spruce wood                   383   5 stacks + 63
+Chiseled deepslate                     399   6 stacks + 15
 Moss block                             382   5 stacks + 62
 Yellow stained glass                   377   5 stacks + 57
 Polished blackstone slab               350   5 stacks + 30
 Polished blackstone stairs             350   5 stacks + 30
-Polished deepslate stairs              332   5 stacks + 12
+Stripped spruce wood                   344   5 stacks + 24
 White wool                             321   5 stacks + 1
-Red concrete                           309   4 stacks + 53
 Pink stained glass                     308   4 stacks + 52
+Polished deepslate stairs              308   4 stacks + 52
 Flowering azalea leaves                298   4 stacks + 42
 Tuff brick wall                        296   4 stacks + 40
 Orange stained glass                   293   4 stacks + 37
 Observer                               291   4 stacks + 35
+Red concrete                           282   4 stacks + 26
 Blue concrete                          260   4 stacks + 4
 Flower pot                             260   4 stacks + 4
 Bookshelf                              230   3 stacks + 38
-Dark oak sign                          216   13 stacks + 8
 Item frame                             215   3 stacks + 23
-Spruce fence gate                      212   3 stacks + 20
 Azalea leaves                          203   3 stacks + 11
+Dark oak sign                          202   12 stacks + 10
+Spruce fence gate                      192   3 stacks
 White concrete                         182   2 stacks + 54
 Purple concrete                        171   2 stacks + 43
-Iron bars                              164   2 stacks + 36
 Yellow concrete                        140   2 stacks + 12
 Dark prismarine                        119   1 stack + 55
 Scaffolding                            115   1 stack + 51
 Barrel                                 112   1 stack + 48
 Magenta concrete                       111   1 stack + 47
-Spruce fence                           100   1 stack + 36
 Flowering azalea                        97   1 stack + 33
 Purple wool                             89   1 stack + 25
 Red wool                                88   1 stack + 24
 Yellow wool                             88   1 stack + 24
 Blue wool                               87   1 stack + 23
-Dirt                                    81   1 stack + 17
 Light blue concrete                     81   1 stack + 17
 Stripped birch log                      81   1 stack + 17
+Spruce fence                            80   1 stack + 16
 Polished blackstone bricks              75   1 stack + 11
 Orange terracotta                       70   1 stack + 6
 Orange concrete                         63   63
@@ -100,9 +98,6 @@ Dispenser                               51   51
 Piston                                  51   51
 Redstone block                          51   51
 Redstone lamp                           51   51
-Green stained glass                     42   42
-Carrot                                  40   40
-Potato                                  40   40
 Ladder                                  37   37
 Tuff brick stairs                       33   33
 Allium                                  32   32
@@ -110,10 +105,9 @@ Azure bluet                             32   32
 Blue orchid                             32   32
 Oxeye daisy                             32   32
 Red tulip                               32   32
-Hay block                               25   25
-Lime stained glass                      24   24
 Red banner                              22   1 stack + 6
 Bricks                                  21   21
+Hay block                               21   21
 Prismarine bricks                       21   21
 Purpur block                            21   21
 Armor stand                             20   1 stack + 4
@@ -127,7 +121,6 @@ Cyan stained glass                      16   16
 Blue ice                                15   15
 Grindstone                              13   13
 Polished deepslate slab                 12   12
-Red bed                                 12   12
 Yellow glazed terracotta                12   12
 Amethyst block                           8   8
 Black banner                             8   8
@@ -138,20 +131,21 @@ Spruce door                              8   8
 Stonecutter                              8   8
 Oak log                                  7   7
 Oak sign                                 7   7
-Composter                                6   6
-Crafting table                           6   6
 Pink banner                              6   6
 Polished blackstone brick wall           6   6
-Ender chest                              5   5
+Composter                                5   5
+Crafting table                           5   5
+Lime stained glass                       5   5
 Anvil                                    4   4
 Blue banner                              4   4
+Ender chest                              4   4
 Light blue banner                        4   4
-Lily pad                                 4   4
 Magenta banner                           4   4
 Orange banner                            4   4
 Purple banner                            4   4
 Yellow banner                            4   4
 Furnace                                  3   3
+Lily pad                                 3   3
 Azalea                                   2   2
 Crimson fungus                           2   2
 Fern                                     2   2
@@ -213,6 +207,7 @@ Deepslate redstone ore                   1   1
 Diamond block                            1   1
 Diamond ore                              1   1
 Diorite                                  1   1
+Dirt                                     1   1
 Dried kelp block                         1   1
 Dripstone block                          1   1
 Dropper                                  1   1
@@ -329,25 +324,50 @@ Waxed cut copper slab                    1   1
 Waxed cut copper stairs                  1   1
 White terracotta                         1   1
 
-Water source blocks: 201 (flowing water not counted). Cauldrons: 17, only the 2 in the armory hold water.
+Water source blocks: 200 (flowing water not counted). Cauldrons: 17, only the 2 in the armory hold water.
 
 PART 2: WHAT CHANGES COMPARED WITH THE SHROOMLIGHT AND LANTERN VERSION
-(already included in part 1)
+(already included in part 1; froglights, no lightning rods, no corner rooms)
 
 ITEM                                 CHANGE
 -------------------------------------------
-Ochre froglight                       +3648
-Spruce slab                             +55
-Chiseled deepslate                       -1
+Ochre froglight                       +3559
+Polished tuff                           +96
+Tuff bricks                             +76
+Composter                                -1
+Crafting table                           -1
+Lily pad                                 -1
+Ender chest                              -1
 Stone                                    -2
+Hay block                                -4
 Stone bricks                             -5
-Deepslate tiles                         -11
+Red bed                                 -12
+Dark oak sign                           -14
+Chiseled deepslate                      -17
 Sea lantern                             -17
-Polished diorite                        -29
-Tuff bricks                             -32
+Lime stained glass                      -19
+Spruce fence gate                       -20
+Spruce fence                            -20
+Polished deepslate stairs               -24
+Spruce slab                             -25
+Red concrete                            -27
+Stripped spruce wood                    -39
+Potato                                  -40
+Carrot                                  -40
+Green stained glass                     -42
 Lightning rod                           -55
+Chain                                   -63
+Chest                                   -68
+Glass                                   -80
+Dirt                                    -80
+Deepslate tiles                         -90
 Torch                                   -93
-Spruce planks                          -221
+Iron bars                              -164
+Deepslate tile slab                    -178
+Spruce planks                          -212
+Polished deepslate                     -229
+Polished diorite                       -246
+Deepslate bricks                       -268
 Lantern                               -1691
 Shroomlight                           -1847
 
