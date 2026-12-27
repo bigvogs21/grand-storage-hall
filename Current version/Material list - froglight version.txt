@@ -14,7 +14,7 @@ Cobbled deepslate                    16312   254 stacks + 56
 Tuff bricks                          11644   181 stacks + 60
 Deepslate tiles                      10935   170 stacks + 55
 Deepslate tile stairs                 8161   127 stacks + 33
-Spruce planks                         7248   113 stacks + 16
+Spruce planks                         7193   112 stacks + 25
 Stone bricks                          6969   108 stacks + 57
 Polished tuff                         5954   93 stacks + 2
 Cobbled deepslate slab                5103   79 stacks + 47
@@ -38,8 +38,8 @@ Red stained glass                      738   11 stacks + 34
 Purple stained glass                   626   9 stacks + 50
 Light blue stained glass               583   9 stacks + 7
 Light gray stained glass               558   8 stacks + 46
+Spruce slab                            558   8 stacks + 46
 Magenta stained glass                  557   8 stacks + 45
-Spruce slab                            503   7 stacks + 55
 Comparator                             500   7 stacks + 52
 Blue stained glass                     485   7 stacks + 37
 Cracked deepslate bricks               470   7 stacks + 22
@@ -92,7 +92,6 @@ Orange terracotta                       70   1 stack + 6
 Orange concrete                         63   63
 Chiseled stone bricks                   61   61
 Brown terracotta                        60   60
-Lightning rod                           55   55
 Stone brick stairs                      55   55
 Pink concrete                           53   53
 Lectern                                 52   52
@@ -338,6 +337,7 @@ PART 2: WHAT CHANGES COMPARED WITH THE SHROOMLIGHT AND LANTERN VERSION
 ITEM                                 CHANGE
 -------------------------------------------
 Ochre froglight                       +3648
+Spruce slab                             +55
 Chiseled deepslate                       -1
 Stone                                    -2
 Stone bricks                             -5
@@ -345,8 +345,9 @@ Deepslate tiles                         -11
 Sea lantern                             -17
 Polished diorite                        -29
 Tuff bricks                             -32
+Lightning rod                           -55
 Torch                                   -93
-Spruce planks                          -166
+Spruce planks                          -221
 Lantern                               -1691
 Shroomlight                           -1847
 
