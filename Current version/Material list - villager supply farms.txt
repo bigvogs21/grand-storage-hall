@@ -45,7 +45,7 @@ Green concrete                          32   32
 Soul sand                                8   8
 Chiseled deepslate                       1   1
 
-Water source blocks: 640 on this level. The tall up lifts must be water sources all the way up.
+Water source blocks: 640 on this level. The two up lifts need 248 more, because every water block in them must be a source.
 
 PART 2: ONE FARM ROW OF EACH KIND
 (each row works alone, so you can build them one at a time)
