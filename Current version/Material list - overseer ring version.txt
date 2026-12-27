@@ -4,41 +4,41 @@ Counted from "Grand Storage Hall 112 - overseer ring.litematic".
 Stacks are 64, or 16 for signs, banners and armor stands. Beds do not stack.
 Chests are counted singly: a double chest is 2.
 
-Size: 112 x 112, 118 tall. The redstone-only schematic lines up 8 blocks east, 39 up and 8 south of this one's lowest north-west corner.
+Size: 108 x 108, 118 tall. The redstone-only schematic lines up 6 blocks east, 39 up and 6 south of this one's lowest north-west corner.
 
 PART 1: EVERYTHING
 
 ITEM                                 COUNT   STACKS
 ----------------------------------------------------------------
-Deepslate bricks                     22257   347 stacks + 49
-Polished deepslate                   17711   276 stacks + 47
+Deepslate bricks                     21506   336 stacks + 2
+Polished deepslate                   17718   276 stacks + 54
 Cobbled deepslate                    16312   254 stacks + 56
-Deepslate tiles                      12252   191 stacks + 28
-Tuff bricks                          11660   182 stacks + 12
-Deepslate tile stairs                 8161   127 stacks + 33
-Spruce planks                         8142   127 stacks + 14
-Polished tuff                         6978   109 stacks + 2
+Deepslate tiles                      12192   190 stacks + 32
+Tuff bricks                          11658   182 stacks + 10
+Deepslate tile stairs                 8195   128 stacks + 3
+Spruce planks                         8023   125 stacks + 23
 Stone bricks                          6969   108 stacks + 57
+Polished tuff                         6708   104 stacks + 52
 Cobbled deepslate slab                5103   79 stacks + 47
-Deepslate tile slab                   4508   70 stacks + 28
+Deepslate tile slab                   4628   72 stacks + 20
+Light gray stained glass              4466   69 stacks + 50
 Chest                                 4280   66 stacks + 56
-Light gray stained glass              4048   63 stacks + 16
 Smooth stone                          3992   62 stacks + 24
 Stone                                 3925   61 stacks + 21
 Ochre froglight                       3551   55 stacks + 31
 Smooth stone slab                     3293   51 stacks + 29
 Polished diorite                      3119   48 stacks + 47
 Hopper                                3020   47 stacks + 12
-Polished tuff slab                    2998   46 stacks + 54
-Purpur block                          2287   35 stacks + 47
+Polished tuff slab                    2966   46 stacks + 22
+Purpur block                          2123   33 stacks + 11
 Tuff brick slab                       1901   29 stacks + 45
 Glass                                 1867   29 stacks + 11
 Redstone dust                         1383   21 stacks + 39
 Gray stained glass                    1080   16 stacks + 56
-Spruce slab                           1066   16 stacks + 42
-Purple concrete                       1003   15 stacks + 43
-Pearlescent froglight                  946   14 stacks + 50
+Spruce slab                           1006   15 stacks + 46
+Purple concrete                        955   14 stacks + 59
 Chain                                  896   14 stacks
+Pearlescent froglight                  878   13 stacks + 46
 White stained glass                    853   13 stacks + 21
 Mud                                    742   11 stacks + 38
 Red stained glass                      738   11 stacks + 34
@@ -55,8 +55,8 @@ Redstone torch                         450   7 stacks + 2
 Andesite                               443   6 stacks + 59
 Spruce stairs                          435   6 stacks + 51
 Chiseled deepslate                     399   6 stacks + 15
+Purpur slab                            396   6 stacks + 12
 Moss block                             382   5 stacks + 62
-Purpur slab                            380   5 stacks + 60
 Yellow stained glass                   377   5 stacks + 57
 Polished blackstone slab               350   5 stacks + 30
 Polished blackstone stairs             350   5 stacks + 30
@@ -68,10 +68,10 @@ Flowering azalea leaves                298   4 stacks + 42
 Tuff brick wall                        296   4 stacks + 40
 Orange stained glass                   293   4 stacks + 37
 Observer                               291   4 stacks + 35
-Red concrete                           282   4 stacks + 26
+Red concrete                           273   4 stacks + 17
 Blue concrete                          260   4 stacks + 4
 Flower pot                             260   4 stacks + 4
-Dark oak sign                          250   15 stacks + 10
+Dark oak sign                          252   15 stacks + 12
 Bookshelf                              230   3 stacks + 38
 Item frame                             215   3 stacks + 23
 Azalea leaves                          203   3 stacks + 11
@@ -104,6 +104,7 @@ Piston                                  51   51
 Redstone block                          51   51
 Redstone lamp                           51   51
 Ladder                                  37   37
+Purpur stairs                           34   34
 Tuff brick stairs                       33   33
 Allium                                  32   32
 Azure bluet                             32   32
@@ -336,27 +337,30 @@ PART 2: WHAT CHANGES COMPARED WITH THE FROGLIGHT VERSION WITHOUT THE RING
 
 ITEM                                 CHANGE
 -------------------------------------------
-Deepslate bricks                      +5747
-Light gray stained glass              +3490
-Purpur block                          +2266
-Deepslate tile slab                   +1876
-Deepslate tiles                       +1396
-Polished tuff slab                    +1038
-Polished deepslate                     +954
-Pearlescent froglight                  +946
-Spruce planks                          +940
-Polished tuff                          +928
-Purple concrete                        +832
-Spruce slab                            +588
-Purpur slab                            +380
-Dark oak sign                           +48
+Deepslate bricks                      +4996
+Light gray stained glass              +3908
+Purpur block                          +2102
+Deepslate tile slab                   +1996
+Deepslate tiles                       +1336
+Polished tuff slab                    +1006
+Polished deepslate                     +961
+Pearlescent froglight                  +878
+Spruce planks                          +821
+Purple concrete                        +784
+Polished tuff                          +658
+Spruce slab                            +528
+Purpur slab                            +396
+Dark oak sign                           +50
+Deepslate tile stairs                   +34
+Purpur stairs                           +34
 Black concrete                          +26
-Soul sand                               +16
 Verdant froglight                       +16
-Lectern                                  +2
+Soul sand                               +16
 Spruce stairs                            +2
+Lectern                                  +2
 Ochre froglight                          -8
-Tuff bricks                             -92
+Red concrete                             -9
+Tuff bricks                             -94
 
 PART 3: FILTER ITEMS
 (go inside the filter hoppers, not counted above, same as the armory version)
