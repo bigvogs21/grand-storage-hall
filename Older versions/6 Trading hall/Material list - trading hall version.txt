@@ -1,0 +1,830 @@
+GRAND STORAGE HALL 112 - TRADING HALL VERSION: FULL MATERIAL LIST
+
+Counted from "Grand Storage Hall 112 - trading hall.litematic".
+Stacks are 64, or 16 for signs, banners and armor stands. Beds do not stack.
+Chests are counted singly: a double chest is 2.
+
+PART 1: EVERYTHING (both storage floors, armory and trading hall)
+
+ITEM                                 COUNT   STACKS
+----------------------------------------------------------------
+Polished deepslate                   16986   265 stacks + 26
+Deepslate bricks                     16778   262 stacks + 10
+Cobbled deepslate                    16312   254 stacks + 56
+Tuff bricks                          11676   182 stacks + 28
+Deepslate tiles                      10946   171 stacks + 2
+Deepslate tile stairs                 8161   127 stacks + 33
+Spruce planks                         7414   115 stacks + 54
+Stone bricks                          6974   108 stacks + 62
+Polished tuff                         5954   93 stacks + 2
+Cobbled deepslate slab                5103   79 stacks + 47
+Chest                                 4348   67 stacks + 60
+Smooth stone                          3992   62 stacks + 24
+Stone                                 3927   61 stacks + 23
+Polished diorite                      3365   52 stacks + 37
+Smooth stone slab                     3293   51 stacks + 29
+Hopper                                3020   47 stacks + 12
+Deepslate tile slab                   2810   43 stacks + 58
+Polished tuff slab                    1960   30 stacks + 40
+Glass                                 1947   30 stacks + 27
+Tuff brick slab                       1901   29 stacks + 45
+Shroomlight                           1848   28 stacks + 56
+Lantern                               1691   26 stacks + 27
+Redstone dust                         1383   21 stacks + 39
+Gray stained glass                    1080   16 stacks + 56
+Chain                                  959   14 stacks + 63
+White stained glass                    853   13 stacks + 21
+Mud                                    742   11 stacks + 38
+Red stained glass                      738   11 stacks + 34
+Purple stained glass                   626   9 stacks + 50
+Light blue stained glass               583   9 stacks + 7
+Light gray stained glass               558   8 stacks + 46
+Magenta stained glass                  557   8 stacks + 45
+Spruce slab                            503   7 stacks + 55
+Comparator                             500   7 stacks + 52
+Blue stained glass                     485   7 stacks + 37
+Cracked deepslate bricks               470   7 stacks + 22
+Repeater                               463   7 stacks + 15
+Polished andesite                      460   7 stacks + 12
+Deepslate brick stairs                 453   7 stacks + 5
+Redstone torch                         450   7 stacks + 2
+Andesite                               443   6 stacks + 59
+Spruce stairs                          433   6 stacks + 49
+Chiseled deepslate                     416   6 stacks + 32
+Stripped spruce wood                   383   5 stacks + 63
+Moss block                             382   5 stacks + 62
+Yellow stained glass                   377   5 stacks + 57
+Polished blackstone slab               350   5 stacks + 30
+Polished blackstone stairs             350   5 stacks + 30
+Polished deepslate stairs              332   5 stacks + 12
+White wool                             321   5 stacks + 1
+Red concrete                           309   4 stacks + 53
+Pink stained glass                     308   4 stacks + 52
+Flowering azalea leaves                298   4 stacks + 42
+Tuff brick wall                        296   4 stacks + 40
+Orange stained glass                   293   4 stacks + 37
+Observer                               291   4 stacks + 35
+Blue concrete                          260   4 stacks + 4
+Flower pot                             260   4 stacks + 4
+Bookshelf                              230   3 stacks + 38
+Dark oak sign                          216   13 stacks + 8
+Item frame                             215   3 stacks + 23
+Spruce fence gate                      212   3 stacks + 20
+Azalea leaves                          203   3 stacks + 11
+White concrete                         182   2 stacks + 54
+Purple concrete                        171   2 stacks + 43
+Iron bars                              164   2 stacks + 36
+Yellow concrete                        140   2 stacks + 12
+Dark prismarine                        119   1 stack + 55
+Scaffolding                            115   1 stack + 51
+Barrel                                 112   1 stack + 48
+Magenta concrete                       111   1 stack + 47
+Spruce fence                           100   1 stack + 36
+Flowering azalea                        97   1 stack + 33
+Torch                                   93   1 stack + 29
+Purple wool                             89   1 stack + 25
+Red wool                                88   1 stack + 24
+Yellow wool                             88   1 stack + 24
+Blue wool                               87   1 stack + 23
+Dirt                                    81   1 stack + 17
+Light blue concrete                     81   1 stack + 17
+Stripped birch log                      81   1 stack + 17
+Polished blackstone bricks              75   1 stack + 11
+Orange terracotta                       70   1 stack + 6
+Orange concrete                         63   63
+Chiseled stone bricks                   61   61
+Brown terracotta                        60   60
+Lightning rod                           55   55
+Stone brick stairs                      55   55
+Pink concrete                           53   53
+Lectern                                 52   52
+Dark oak planks                         51   51
+Dispenser                               51   51
+Piston                                  51   51
+Redstone block                          51   51
+Redstone lamp                           51   51
+Green stained glass                     42   42
+Carrot                                  40   40
+Potato                                  40   40
+Ladder                                  37   37
+Tuff brick stairs                       33   33
+Allium                                  32   32
+Azure bluet                             32   32
+Blue orchid                             32   32
+Oxeye daisy                             32   32
+Red tulip                               32   32
+Hay block                               25   25
+Lime stained glass                      24   24
+Red banner                              22   1 stack + 6
+Bricks                                  21   21
+Prismarine bricks                       21   21
+Purpur block                            21   21
+Armor stand                             20   1 stack + 4
+Fletching table                         20   20
+Blast furnace                           19   19
+Smithing table                          19   19
+Sea lantern                             18   18
+Cartography table                       17   17
+Cauldron                                17   17
+Cobbled deepslate stairs                16   16
+Cyan stained glass                      16   16
+Blue ice                                15   15
+Grindstone                              13   13
+Polished deepslate slab                 12   12
+Red bed                                 12   12
+Yellow glazed terracotta                12   12
+Amethyst block                           8   8
+Black banner                             8   8
+Brewing stand                            8   8
+Moss carpet                              8   8
+Polished andesite stairs                 8   8
+Spruce door                              8   8
+Stonecutter                              8   8
+Oak log                                  7   7
+Oak sign                                 7   7
+Composter                                6   6
+Crafting table                           6   6
+Pink banner                              6   6
+Polished blackstone brick wall           6   6
+Ender chest                              5   5
+Anvil                                    4   4
+Blue banner                              4   4
+Light blue banner                        4   4
+Lily pad                                 4   4
+Magenta banner                           4   4
+Orange banner                            4   4
+Purple banner                            4   4
+Yellow banner                            4   4
+Furnace                                  3   3
+Azalea                                   2   2
+Crimson fungus                           2   2
+Fern                                     2   2
+Loom                                     2   2
+Smoker                                   2   2
+Soul sand                                2   2
+Spruce trapdoor                          2   2
+Warped fungus                            2   2
+Acacia leaves                            1   1
+Acacia log                               1   1
+Acacia planks                            1   1
+Ancient debris                           1   1
+Bamboo planks                            1   1
+Basalt                                   1   1
+Birch leaves                             1   1
+Birch log                                1   1
+Birch planks                             1   1
+Black concrete                           1   1
+Black wool                               1   1
+Blackstone                               1   1
+Brown concrete                           1   1
+Brown wool                               1   1
+Campfire                                 1   1
+Cherry leaves                            1   1
+Cherry log                               1   1
+Cherry planks                            1   1
+Chiseled tuff                            1   1
+Chiseled tuff bricks                     1   1
+Clay                                     1   1
+Coal block                               1   1
+Coal ore                                 1   1
+Coarse dirt                              1   1
+Cobblestone                              1   1
+Cobblestone slab                         1   1
+Cobblestone stairs                       1   1
+Copper ore                               1   1
+Crafter                                  1   1
+Crimson nylium                           1   1
+Crimson planks                           1   1
+Crimson stem                             1   1
+Crying obsidian                          1   1
+Cut red sandstone                        1   1
+Cut sandstone                            1   1
+Cyan concrete                            1   1
+Cyan wool                                1   1
+Dark oak leaves                          1   1
+Dark oak slab                            1   1
+Dark oak stairs                          1   1
+Deepslate                                1   1
+Deepslate brick slab                     1   1
+Deepslate coal ore                       1   1
+Deepslate copper ore                     1   1
+Deepslate diamond ore                    1   1
+Deepslate emerald ore                    1   1
+Deepslate gold ore                       1   1
+Deepslate iron ore                       1   1
+Deepslate lapis ore                      1   1
+Deepslate redstone ore                   1   1
+Diamond block                            1   1
+Diamond ore                              1   1
+Diorite                                  1   1
+Dried kelp block                         1   1
+Dripstone block                          1   1
+Dropper                                  1   1
+Emerald block                            1   1
+Emerald ore                              1   1
+Enchanting table                         1   1
+End stone                                1   1
+End stone bricks                         1   1
+Glowstone                                1   1
+Gold block                               1   1
+Gold ore                                 1   1
+Granite                                  1   1
+Grass block                              1   1
+Gravel                                   1   1
+Gray concrete                            1   1
+Gray wool                                1   1
+Green concrete                           1   1
+Green wool                               1   1
+Honey block                              1   1
+Iron block                               1   1
+Iron ore                                 1   1
+Jungle leaves                            1   1
+Jungle log                               1   1
+Jungle planks                            1   1
+Lapis block                              1   1
+Lapis ore                                1   1
+Light blue wool                          1   1
+Light gray concrete                      1   1
+Light gray wool                          1   1
+Lime concrete                            1   1
+Lime wool                                1   1
+Magenta wool                             1   1
+Mangrove leaves                          1   1
+Mangrove log                             1   1
+Mangrove planks                          1   1
+Mangrove roots                           1   1
+Melon                                    1   1
+Mossy cobblestone                        1   1
+Mossy stone bricks                       1   1
+Mud bricks                               1   1
+Muddy mangrove roots                     1   1
+Nether bricks                            1   1
+Nether gold ore                          1   1
+Nether quartz ore                        1   1
+Nether wart block                        1   1
+Netherrack                               1   1
+Note block                               1   1
+Oak leaves                               1   1
+Oak planks                               1   1
+Oak slab                                 1   1
+Oak stairs                               1   1
+Oak trapdoor                             1   1
+Obsidian                                 1   1
+Orange wool                              1   1
+Oxidized copper                          1   1
+Packed ice                               1   1
+Packed mud                               1   1
+Pink wool                                1   1
+Podzol                                   1   1
+Polished blackstone                      1   1
+Polished granite                         1   1
+Prismarine                               1   1
+Pumpkin                                  1   1
+Quartz block                             1   1
+Quartz bricks                            1   1
+Quartz pillar                            1   1
+Raw copper block                         1   1
+Raw gold block                           1   1
+Raw iron block                           1   1
+Red nether bricks                        1   1
+Red sand                                 1   1
+Red sandstone                            1   1
+Redstone ore                             1   1
+Rooted dirt                              1   1
+Sand                                     1   1
+Sandstone                                1   1
+Sandstone slab                           1   1
+Sandstone stairs                         1   1
+Slime block                              1   1
+Smooth red sandstone                     1   1
+Smooth sandstone                         1   1
+Snow block                               1   1
+Soul soil                                1   1
+Spruce leaves                            1   1
+Spruce log                               1   1
+Sticky piston                            1   1
+Stone brick slab                         1   1
+Stone button                             1   1
+Stone slab                               1   1
+Stone stairs                             1   1
+Stripped acacia log                      1   1
+Stripped cherry log                      1   1
+Stripped dark oak log                    1   1
+Stripped jungle log                      1   1
+Stripped mangrove log                    1   1
+Stripped oak log                         1   1
+Stripped spruce log                      1   1
+Target                                   1   1
+Terracotta                               1   1
+Tinted glass                             1   1
+Tuff                                     1   1
+Warped nylium                            1   1
+Warped planks                            1   1
+Warped stem                              1   1
+Warped wart block                        1   1
+Waxed chiseled copper                    1   1
+Waxed copper block                       1   1
+Waxed copper bulb                        1   1
+Waxed copper grate                       1   1
+Waxed cut copper                         1   1
+Waxed cut copper slab                    1   1
+Waxed cut copper stairs                  1   1
+White terracotta                         1   1
+
+Water source blocks: 201 (flowing water not counted). Cauldrons: 17, only the 2 in the armory hold water.
+
+PART 2: WHAT THE TRADING HALL ADDS ON TOP OF THE ARMORY VERSION
+(already included in part 1)
+
+ITEM                                 COUNT   STACKS
+----------------------------------------------------------------
+Deepslate bricks                      6796   106 stacks + 12
+Polished deepslate                    5941   92 stacks + 53
+Tuff bricks                           5896   92 stacks + 8
+Spruce planks                         5323   83 stacks + 11
+Deepslate tiles                       4219   65 stacks + 59
+Cobbled deepslate                     3856   60 stacks + 16
+Polished tuff                         3116   48 stacks + 44
+Deepslate tile stairs                 2620   40 stacks + 60
+Polished tuff slab                    1960   30 stacks + 40
+Tuff brick slab                       1900   29 stacks + 44
+Shroomlight                           1131   17 stacks + 43
+Cobbled deepslate slab                 792   12 stacks + 24
+Spruce slab                            432   6 stacks + 48
+Lantern                                430   6 stacks + 46
+White wool                             320   5 stacks
+White stained glass                    288   4 stacks + 32
+Chest                                  228   3 stacks + 36
+Chiseled deepslate                     224   3 stacks + 32
+Polished diorite                       217   3 stacks + 25
+Spruce fence gate                      212   3 stacks + 20
+Blue stained glass                     208   3 stacks + 16
+Purple stained glass                   208   3 stacks + 16
+Red stained glass                      208   3 stacks + 16
+Yellow stained glass                   208   3 stacks + 16
+Bookshelf                              200   3 stacks + 8
+Chain                                  183   2 stacks + 55
+Dark oak sign                          178   11 stacks + 2
+Deepslate tile slab                    178   2 stacks + 50
+Stripped spruce wood                   167   2 stacks + 39
+Iron bars                              164   2 stacks + 36
+Flower pot                             160   2 stacks + 32
+Spruce fence                           100   1 stack + 36
+Red concrete                            98   1 stack + 34
+Purple wool                             88   1 stack + 24
+Red wool                                87   1 stack + 23
+Yellow wool                             87   1 stack + 23
+Blue wool                               86   1 stack + 22
+Dirt                                    80   1 stack + 16
+Glass                                   80   1 stack + 16
+Stripped birch log                      80   1 stack + 16
+Blue concrete                           71   1 stack + 7
+Purple concrete                         71   1 stack + 7
+Yellow concrete                         68   1 stack + 4
+Deepslate brick stairs                  64   1 stack
+Brown terracotta                        60   60
+Chiseled stone bricks                   60   60
+Dark prismarine                         60   60
+Polished blackstone bricks              60   60
+Lectern                                 50   50
+Polished andesite                       48   48
+Spruce stairs                           48   48
+Green stained glass                     42   42
+Carrot                                  40   40
+Potato                                  40   40
+Allium                                  32   32
+Azure bluet                             32   32
+Blue orchid                             32   32
+Oxeye daisy                             32   32
+Red tulip                               32   32
+Hay block                               24   24
+Polished deepslate stairs               24   24
+Bricks                                  20   20
+Fletching table                         20   20
+Prismarine bricks                       20   20
+Purpur block                            20   20
+Lime stained glass                      19   19
+Blast furnace                           15   15
+Cartography table                       15   15
+Cauldron                                15   15
+Smithing table                          15   15
+Red bed                                 12   12
+Grindstone                              10   10
+Composter                                6   6
+Barrel                                   5   5
+Brewing stand                            5   5
+Stonecutter                              5   5
+Crafting table                           1   1
+Ender chest                              1   1
+Lily pad                                 1   1
+
+Not needed any more: 12 polished deepslate slabs, 90 white concrete, 6 magenta concrete, 9 orange concrete, 6 pink concrete, 6 light blue concrete.
+Extra water source blocks: 1.
+
+PART 3: FILTER ITEMS
+(go inside the filter hoppers, not counted above, same as the armory version)
+--------------------------------------------------------------
+Stick                                1641
+Oxidized copper                        41
+Chorus fruit                           41
+Copper bulb                            41
+End rod                                41
+Copper grate                           41
+Purpur block                           41
+Chiseled copper                        41
+End stone bricks                       41
+Cut copper slab                        41
+Prismarine crystals                    41
+Cut copper stairs                      41
+Dark prismarine                        41
+Cut copper                             41
+Prismarine bricks                      41
+Nether quartz ore                      41
+Prismarine                             41
+Nether gold ore                        41
+Sea lantern                            41
+Deepslate emerald ore                  41
+Warped wart block                      41
+Deepslate diamond ore                  41
+Nether wart block                      41
+Deepslate lapis ore                    41
+Shroomlight                            41
+Deepslate redstone ore                 41
+Crying obsidian                        41
+Deepslate gold ore                     41
+Polished blackstone bricks             41
+Deepslate copper ore                   41
+Polished blackstone                    41
+Deepslate iron ore                     41
+Red nether bricks                      41
+Deepslate coal ore                     41
+Nether brick                           41
+Emerald ore                            41
+Nether bricks                          41
+Diamond ore                            41
+Magma block                            41
+Lapis ore                              41
+Soul soil                              41
+Redstone ore                           41
+Glowstone dust                         41
+Gold ore                               41
+Glowstone                              41
+Copper ore                             41
+Quartz pillar                          41
+Iron ore                               41
+Quartz bricks                          41
+Coal ore                               41
+Quartz block                           41
+Pointed dripstone                      41
+Dripstone block                        41
+Brick                                  41
+Bricks                                 41
+Cut red sandstone                      41
+Smooth red sandstone                   41
+Red sandstone                          41
+Sandstone slab                         41
+Sandstone stairs                       41
+Cut sandstone                          41
+Smooth sandstone                       41
+Tuff brick slab                        41
+Tuff brick stairs                      41
+Chiseled tuff bricks                   41
+Chiseled tuff                          41
+Polished tuff                          41
+Tuff bricks                            41
+Deepslate tile slab                    41
+Deepslate tile stairs                  41
+Deepslate brick slab                   41
+Deepslate brick stairs                 41
+Chiseled deepslate                     41
+Polished deepslate                     41
+Deepslate tiles                        41
+Deepslate bricks                       41
+Oak sapling                            41
+Spruce sapling                         41
+Birch sapling                          41
+Jungle sapling                         41
+Acacia sapling                         41
+Dark oak sapling                       41
+Mangrove propagule                     41
+Cherry sapling                         41
+Oak leaves                             41
+Spruce leaves                          41
+Birch leaves                           41
+Jungle leaves                          41
+Acacia leaves                          41
+Dark oak leaves                        41
+Mangrove leaves                        41
+Cherry leaves                          41
+Azalea leaves                          41
+Flowering azalea leaves                41
+Mangrove roots                         41
+Muddy mangrove roots                   41
+Crimson fungus                         41
+Warped fungus                          41
+Crimson nylium                         41
+Warped nylium                          41
+Weeping vines                          41
+Polished granite                       41
+Polished diorite                       41
+Polished andesite                      41
+Mossy stone bricks                     41
+Stone brick wall                       41
+Stone brick slab                       41
+Stone brick stairs                     41
+Smooth stone slab                      41
+Stone slab                             41
+Stone stairs                           41
+Cobblestone wall                       41
+Cobblestone slab                       41
+Cobblestone stairs                     41
+Mossy cobblestone                      41
+Packed ice                             41
+Snow block                             41
+White terracotta                       41
+Mud bricks                             41
+Packed mud                             41
+Mud                                    41
+Clay                                   41
+Rooted dirt                            41
+Coarse dirt                            41
+Podzol                                 41
+Grass block                            41
+Wheat seeds                            41
+Beetroot seeds                         41
+Pumpkin seeds                          41
+Melon seeds                            41
+Sweet berries                          41
+Melon                                  41
+Dried kelp block                       41
+Brown mushroom                         41
+Red mushroom                           41
+Dandelion                              41
+Poppy                                  41
+Azure bluet                            41
+Oxeye daisy                            41
+Cornflower                             41
+Allium                                 41
+Lily of the valley                     41
+Sunflower                              41
+Flowering azalea                       41
+Short grass                            41
+Fern                                   41
+Vine                                   41
+Glow lichen                            41
+Moss carpet                            41
+Lily pad                               41
+Sea pickle                             41
+Red concrete                           41
+White concrete                         41
+Green concrete                         41
+Light gray concrete                    41
+Cyan concrete                          41
+Gray concrete                          41
+Light blue concrete                    41
+Black concrete                         41
+Blue concrete                          41
+Brown concrete                         41
+Purple concrete                        41
+Orange concrete                        41
+Magenta concrete                       41
+Yellow concrete                        41
+Pink concrete                          41
+Lime concrete                          41
+Red wool                               41
+White wool                             41
+Green wool                             41
+Light gray wool                        41
+Cyan wool                              41
+Gray wool                              41
+Light blue wool                        41
+Black wool                             41
+Blue wool                              41
+Brown wool                             41
+Purple wool                            41
+Orange wool                            41
+Magenta wool                           41
+Yellow wool                            41
+Pink wool                              41
+Lime wool                              41
+Red dye                                41
+White dye                              41
+Green dye                              41
+Light gray dye                         41
+Cyan dye                               41
+Gray dye                               41
+Light blue dye                         41
+Black dye                              41
+Blue dye                               41
+Brown dye                              41
+Purple dye                             41
+Orange dye                             41
+Magenta dye                            41
+Yellow dye                             41
+Pink dye                               41
+Lime dye                               41
+Tinted glass                           41
+White stained glass                    41
+Activator rail                         41
+Chain                                  41
+Powered rail                           41
+Iron bars                              41
+Rail                                   41
+Amethyst block                         41
+Scaffolding                            41
+Raw copper block                       41
+Tnt                                    41
+Raw gold block                         41
+Honey block                            41
+Raw iron block                         41
+Slime block                            41
+Copper block                           41
+Redstone lamp                          41
+Coal block                             41
+Tripwire hook                          41
+Redstone block                         41
+Stone button                           41
+Lapis block                            41
+Lever                                  41
+Emerald block                          41
+Target                                 41
+Diamond block                          41
+Note block                             41
+Gold block                             41
+Barrel                                 41
+Iron block                             41
+Crafter                                41
+Charcoal                               41
+Dropper                                41
+Amethyst shard                         41
+Dispenser                              41
+Iron nugget                            41
+Redstone torch                         41
+Raw copper                             41
+Comparator                             41
+Raw gold                               41
+Repeater                               41
+Raw iron                               41
+Sticky piston                          41
+Ancient debris                         41
+Piston                                 41
+Netherite scrap                        41
+Observer                               41
+Netherite ingot                        41
+Chest                                  41
+Emerald                                41
+Hopper                                 41
+Diamond                                41
+Oak planks                             41
+Spruce planks                          41
+Birch planks                           41
+Jungle planks                          41
+Acacia planks                          41
+Dark oak planks                        41
+Mangrove planks                        41
+Cherry planks                          41
+Bamboo planks                          41
+Crimson planks                         41
+Warped planks                          41
+Jungle log                             41
+Acacia log                             41
+Mangrove log                           41
+Cherry log                             41
+Crimson stem                           41
+Warped stem                            41
+Stripped oak log                       41
+Stripped spruce log                    41
+Stripped birch log                     41
+Stripped jungle log                    41
+Stripped acacia log                    41
+Stripped dark oak log                  41
+Stripped mangrove log                  41
+Stripped cherry log                    41
+Torch                                  41
+Crafting table                         41
+Furnace                                41
+Ladder                                 41
+Lantern                                41
+Glass pane                             41
+Item frame                             41
+Glass bottle                           41
+Paper                                  41
+Book                                   41
+Bookshelf                              41
+Flint                                  41
+Ender chest                            41
+Oak stairs                             41
+Oak slab                               41
+Oak fence                              41
+Oak trapdoor                           41
+Spruce stairs                          41
+Spruce slab                            41
+Spruce fence                           41
+Spruce trapdoor                        41
+Dark oak stairs                        41
+Dark oak slab                          41
+Golden carrot                          41
+Cooked beef                            41
+Firework rocket                        41
+Cooked porkchop                        41
+Experience bottle                      41
+Bread                                  41
+Bone meal                              41
+Golden apple                           41
+Leather                                41
+Baked potato                           41
+Feather                                41
+Cooked chicken                         41
+Spider eye                             41
+Cooked mutton                          41
+Ink sac                                41
+Cooked salmon                          41
+Glow ink sac                           41
+Cooked cod                             41
+Phantom membrane                       41
+Apple                                  41
+Shulker shell                          41
+Cookie                                 41
+Rabbit hide                            41
+Dried kelp                             41
+Wind charge                            41
+Glow berries                           41
+Breeze rod                             41
+Beef                                   41
+Wither skeleton skull                  41
+Porkchop                               41
+Blaze rod                              41
+Chicken                                41
+Blaze powder                           41
+Mutton                                 41
+Nether wart                            41
+Cod                                    41
+Ghast tear                             41
+Salmon                                 41
+Magma cream                            41
+Sugar                                  41
+Fermented spider eye                   41
+Ender eye                              41
+Honeycomb                              41
+Glistering melon slice                 41
+Cocoa beans                            41
+Pufferfish                             41
+Hay block                              41
+Dragon breath                          41
+Potato                                 41
+Carrot                                 41
+Wheat                                  41
+Pumpkin                                41
+Cactus                                 41
+Kelp                                   41
+Sugar cane                             41
+Bamboo                                 41
+Birch log                              41
+Oak log                                41
+Spruce log                             41
+Slime ball                             41
+Rotten flesh                           41
+Arrow                                  41
+Gunpowder                              41
+String                                 41
+Bone                                   41
+Quartz                                 41
+Lapis lazuli                           41
+Coal                                   41
+Redstone                               41
+Copper ingot                           41
+Gold nugget                            41
+Gold ingot                             41
+Iron ingot                             41
+Ice                                    41
+Moss block                             41
+Soul sand                              41
+Basalt                                 41
+Blackstone                             41
+End stone                              41
+Obsidian                               41
+Terracotta                             41
+Red sand                               41
+Sandstone                              41
+Glass                                  41
+Stone bricks                           41
+Smooth stone                           41
+Tuff                                   41
+Granite                                41
+Diorite                                41
+Andesite                               41
+Netherrack                             41
+Gravel                                 41
+Sand                                   41
+Dirt                                   41
+Deepslate                              41
+Cobbled deepslate                      41
+Stone                                  41
+Cobblestone                            41
+Bucket                                 10
+Ender pearl                            10
+Egg                                    10
+
+NOT COUNTED: empty shulker boxes for the 50 loaders, items shown in item frames,
+example gear on the armor stands, your own unloader, your warp plates and sharestones,
+villagers, and trade goods.
