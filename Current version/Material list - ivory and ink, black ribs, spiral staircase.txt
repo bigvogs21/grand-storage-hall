@@ -14,7 +14,7 @@ Extra:
 ITEM                                 COUNT   STACKS              MOD
 --------------------------------------------------------------------------------
 Blackstone tiles                     98444   1538 stacks + 12    Supplementaries
-Smooth white sandstone               61298   957 stacks + 50     Biomes O' Plenty
+Smooth white sandstone               61277   957 stacks + 29     Biomes O' Plenty
 Polished blackstone                  32952   514 stacks + 56
 Cut white sandstone                  27058   422 stacks + 50     Biomes O' Plenty
 Umbran planks                        25522   398 stacks + 50     Biomes O' Plenty
@@ -23,7 +23,7 @@ Cut white sandstone slab              4311   67 stacks + 23      Biomes O' Plent
 Stone lamp                            3701   57 stacks + 53      Supplementaries
 Polished blackstone bricks            2819   44 stacks + 3
 Blackstone tile slab                  2815   43 stacks + 63      Supplementaries
-Pink stained glass                    2678   41 stacks + 54
+Pink stained glass                    2699   42 stacks + 11
 Chiseled white sandstone              1219   19 stacks + 3       Biomes O' Plenty
 Umbran sign                            635   39 stacks + 11      Biomes O' Plenty
 Smooth white sandstone stairs          608   9 stacks + 32       Biomes O' Plenty
@@ -110,7 +110,7 @@ PART 2: EVERYTHING, WHOLE BUILD
 ITEM                                 COUNT   STACKS              MOD
 --------------------------------------------------------------------------------
 Blackstone tiles                     98444   1538 stacks + 12    Supplementaries
-Smooth white sandstone               61298   957 stacks + 50     Biomes O' Plenty
+Smooth white sandstone               61277   957 stacks + 29     Biomes O' Plenty
 Polished blackstone                  32953   514 stacks + 57
 Cut white sandstone                  27058   422 stacks + 50     Biomes O' Plenty
 Umbran planks                        25522   398 stacks + 50     Biomes O' Plenty
@@ -126,7 +126,7 @@ Stone                                 3883   60 stacks + 43
 Stone lamp                            3701   57 stacks + 53      Supplementaries
 Smooth stone slab                     3293   51 stacks + 29
 Hopper                                3104   48 stacks + 32
-Pink stained glass                    2986   46 stacks + 42
+Pink stained glass                    3007   46 stacks + 63
 Polished blackstone bricks            2894   45 stacks + 14
 Blackstone tile slab                  2815   43 stacks + 63      Supplementaries
 Bamboo                                1920   30 stacks
