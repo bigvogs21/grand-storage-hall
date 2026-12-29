@@ -23,7 +23,7 @@ Cut white sandstone slab              4311   67 stacks + 23      Biomes O' Plent
 Stone lamp                            3693   57 stacks + 45      Supplementaries
 Blackstone tile slab                  2803   43 stacks + 51      Supplementaries
 Polished blackstone bricks            2787   43 stacks + 35
-Pink stained glass                    2432   38 stacks
+Pink stained glass                    2576   40 stacks + 16
 Chiseled white sandstone              1229   19 stacks + 13      Biomes O' Plenty
 Umbran sign                            635   39 stacks + 11      Biomes O' Plenty
 Smooth white sandstone stairs          608   9 stacks + 32       Biomes O' Plenty
@@ -73,6 +73,7 @@ Tuff brick slab                       2646   41 stacks + 22
 Polished tuff slab                    2638   41 stacks + 14
 Purple stained glass                   632   9 stacks + 56
 Red stained glass                      620   9 stacks + 44
+Light blue stained glass               511   7 stacks + 63
 Blue stained glass                     505   7 stacks + 57
 Polished andesite                      478   7 stacks + 30
 Spruce slab                            478   7 stacks + 30
@@ -83,7 +84,6 @@ Spruce stairs                          436   6 stacks + 52
 Chiseled deepslate                     402   6 stacks + 18
 Yellow stained glass                   388   6 stacks + 4
 Spruce sign                            368   23 stacks
-Light blue stained glass               367   5 stacks + 47
 Stripped spruce wood                   344   5 stacks + 24
 Polished deepslate stairs              308   4 stacks + 52
 Tuff brick wall                        295   4 stacks + 39
@@ -125,9 +125,9 @@ Stone                                 3883   60 stacks + 43
 Stone lamp                            3693   57 stacks + 45      Supplementaries
 Smooth stone slab                     3293   51 stacks + 29
 Hopper                                3104   48 stacks + 32
+Pink stained glass                    2884   45 stacks + 4
 Polished blackstone bricks            2862   44 stacks + 46
 Blackstone tile slab                  2803   43 stacks + 51      Supplementaries
-Pink stained glass                    2740   42 stacks + 52
 Bamboo                                1920   30 stacks
 Sugar cane                            1920   30 stacks
 Observer                              1571   24 stacks + 35
@@ -159,7 +159,6 @@ Flowering azalea leaves                298   4 stacks + 42
 Flower pot                             260   4 stacks + 4
 White concrete                         244   3 stacks + 52
 Bookshelf                              230   3 stacks + 38
-Light blue stained glass               216   3 stacks + 24
 Item frame                             215   3 stacks + 23
 Azalea leaves                          199   3 stacks + 7
 Umbran fence gate                      192   3 stacks            Biomes O' Plenty
@@ -178,6 +177,7 @@ Red wool                                88   1 stack + 24
 Yellow wool                             88   1 stack + 24
 Blue wool                               87   1 stack + 23
 Stripped birch log                      81   1 stack + 17
+Light blue stained glass                72   1 stack + 8
 Orange terracotta                       70   1 stack + 6
 Orange concrete                         64   1 stack
 Brown terracotta                        60   60
