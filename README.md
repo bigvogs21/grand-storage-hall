@@ -6,7 +6,7 @@ This branch is the ivory and ink version, with a throne room under the dome. It 
 
 From top to bottom:
 
-- **Throne room:** three thrones on their own floor under the dome, reached by a ladder in the southwest corner of the crossing.
+- **Throne room:** three thrones on their own floor under the dome, reached by a spiral staircase around the tree in the middle of the hall. A ladder in the southwest corner of the crossing leads there too.
 - **Two storage floors:** 400 item types, sorted by hopper filters into chest banks 5 high. 50 of them are packed into shulker boxes.
 - **Armory:** gear chests, enchanting, brewing and a smithy in the middle of the level below.
 - **Villager trading hall:** 160 stalls around the armory.
