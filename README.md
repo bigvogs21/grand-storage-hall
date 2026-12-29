@@ -2,8 +2,11 @@
 
 A storage hall for Minecraft Java 1.21.1, designed to fit a 112 × 112 hole. It is 127 blocks tall and is shared as Litematica schematics.
 
+This branch is the ivory and ink version, with a throne room under the dome. It needs the mods Supplementaries and Biomes O' Plenty.
+
 From top to bottom:
 
+- **Throne room:** three thrones on their own floor under the dome, reached by a ladder in the southwest corner of the crossing.
 - **Two storage floors:** 400 item types, sorted by hopper filters into chest banks 5 high. 50 of them are packed into shulker boxes.
 - **Armory:** gear chests, enchanting, brewing and a smithy in the middle of the level below.
 - **Villager trading hall:** 160 stalls around the armory.
@@ -13,10 +16,9 @@ From top to bottom:
 
 | Folder | What it holds |
 | --- | --- |
-| `Current version` | The full schematic, a redstone-only schematic of the storage floors, the build guide, the material list, a 3D view and pictures |
+| `Current version` | The full schematic, a redstone-only schematic of the storage floors, the build guide (written for the supply farm version), the material list, a 3D view and pictures |
 | `Current version/Farm rows` | One schematic for each kind of farm row, to build them one at a time |
-| `Current version/Empty lower level` | The same hall with the bottom level left empty |
-| `Older versions` | Earlier designs, from the first single floor to the trading hall |
+| `Older versions` | Earlier designs, from the first single floor to the villager supply farms, and the hall with an empty bottom level |
 | `Signal down` | Pictures of ways to carry a redstone signal downward |
 
 Start with `Grand Storage Hall build guide.pdf`. Download the `.html` files and open them in a browser to look around in 3D.
@@ -36,13 +38,13 @@ The guide explains each step.
 
 ## Testing
 
-The sorter, the trading hall, the farms and the lifts were tested on a 1.21.1 server with Lithium. Other mods and building it by hand were not tested.
+The sorter, the trading hall, the farms and the lifts were tested on a 1.21.1 server with Lithium, in the supply farm version. This version was placed on a server with its mods: nothing broke, no spot is dark enough for monsters, and the redstone blocks are the same. Other mods and building it by hand were not tested.
 
 ## Other branches
 
 - `orange-froglights`: the hall without a level under the trading hall
 - `overseer-ring` and `full-112x112`: a ring of glass pods with an office under the trading hall
-- `villager-supply-farms` and `empty-lower-level`: the two versions that are now on `main`
+- `villager-supply-farms` and `empty-lower-level`: the two versions that are on `main`
 
 ## Related
 
