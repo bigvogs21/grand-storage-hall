@@ -1,0 +1,446 @@
+GRAND STORAGE HALL 112 - IVORY AND INK, BLACK RIBS: FULL MATERIAL LIST
+
+Counted from "Grand Storage Hall 112 - ivory and ink, black ribs.litematic".
+Stacks are 64, or 16 for signs, banners and armor stands. Beds do not stack.
+Chests are counted singly: a double chest is 2.
+
+The blocks marked with a mod name need Supplementaries or Biomes O' Plenty on the server.
+Size: 112 x 112, 127 tall, same as the south entrance version.
+The villager stalls and the farm rows are separate add-ons with their own lists.
+
+PART 1: WHAT CHANGES, compared with the south entrance version
+
+Extra:
+
+ITEM                                 COUNT   STACKS              MOD
+--------------------------------------------------------------------------------
+Smooth white sandstone               45645   713 stacks + 13     Biomes O' Plenty
+Blackstone tiles                     31979   499 stacks + 43     Supplementaries
+Polished blackstone                  28545   446 stacks + 1
+Cut white sandstone                  26937   420 stacks + 57     Biomes O' Plenty
+Blackstone tile stairs                6480   101 stacks + 16     Supplementaries
+Umbran planks                         5395   84 stacks + 19      Biomes O' Plenty
+Cut white sandstone slab              3908   61 stacks + 4       Biomes O' Plenty
+Polished blackstone bricks            3300   51 stacks + 36
+Blackstone tile slab                  3085   48 stacks + 13      Supplementaries
+Pink stained glass                    2439   38 stacks + 7
+Stone lamp                            2133   33 stacks + 21      Supplementaries
+Chiseled white sandstone              1109   17 stacks + 21      Biomes O' Plenty
+Magenta stained glass                 1067   16 stacks + 43
+Crying obsidian                       1001   15 stacks + 41
+Gray stained glass                     770   12 stacks + 2
+Smooth white sandstone stairs          619   9 stacks + 43       Biomes O' Plenty
+Umbran stairs                          519   8 stacks + 7        Biomes O' Plenty
+White sandstone wall                   379   5 stacks + 59       Biomes O' Plenty
+Red concrete                           311   4 stacks + 55
+Polished blackstone stairs             216   3 stacks + 24
+Stripped umbran wood                   216   3 stacks + 24       Biomes O' Plenty
+Umbran slab                            129   2 stacks + 1        Biomes O' Plenty
+Umbran fence                           128   2 stacks            Biomes O' Plenty
+White stained glass                    116   1 stack + 52
+Umbran sign                             67   4 stacks + 3        Biomes O' Plenty
+White concrete                          61   61
+Umbran door                             14   14                  Biomes O' Plenty
+Polished blackstone slab                12   12
+Gold block                              11   11
+Pink banner                              4   4
+Red banner                               4   4
+Ender chest                              2   2
+Smoker                                   2   2
+Furnace                                  1   1
+
+No longer needed:
+
+ITEM                                 COUNT   STACKS              MOD
+--------------------------------------------------------------------------------
+Deepslate tiles                      98174   1533 stacks + 62
+Deepslate bricks                     29937   467 stacks + 49
+Polished deepslate                   29463   460 stacks + 23
+Spruce planks                        24876   388 stacks + 44
+Tuff bricks                          22890   357 stacks + 42
+Cobbled deepslate                    16616   259 stacks + 40
+Glass                                14707   229 stacks + 51
+Deepslate tile stairs                 8177   127 stacks + 49
+Stone bricks                          6956   108 stacks + 44
+Polished tuff                         6948   108 stacks + 36
+Ochre froglight                       5723   89 stacks + 27
+Dirt                                  5577   87 stacks + 9
+Cobbled deepslate slab                5191   81 stacks + 7
+Piston                                4681   73 stacks + 9
+Stone                                 3505   54 stacks + 49
+Redstone dust                         3152   49 stacks + 16
+Polished diorite                      3136   49 stacks
+Deepslate tile slab                   2652   41 stacks + 28
+Tuff brick slab                       2646   41 stacks + 22
+Polished tuff slab                    2638   41 stacks + 14
+Bamboo                                1920   30 stacks
+Sugar cane                            1920   30 stacks
+Observer                              1281   20 stacks + 1
+Purple stained glass                   632   9 stacks + 56
+Red stained glass                      620   9 stacks + 44
+Light gray stained glass               558   8 stacks + 46
+Light blue stained glass               511   7 stacks + 63
+Blue stained glass                     505   7 stacks + 57
+Polished andesite                      478   7 stacks + 30
+Spruce slab                            478   7 stacks + 30
+Cracked deepslate bricks               470   7 stacks + 22
+Deepslate brick stairs                 454   7 stacks + 6
+Melon seeds                            448   7 stacks
+Pumpkin seeds                          448   7 stacks
+Andesite                               442   6 stacks + 58
+Spruce stairs                          436   6 stacks + 52
+Chiseled deepslate                     402   6 stacks + 18
+Yellow stained glass                   388   6 stacks + 4
+Spruce sign                            368   23 stacks
+Stripped spruce wood                   344   5 stacks + 24
+White wool                             321   5 stacks + 1
+Polished deepslate stairs              308   4 stacks + 52
+Tuff brick wall                        295   4 stacks + 39
+Orange stained glass                   293   4 stacks + 37
+Dark oak sign                          267   16 stacks + 11
+Chest                                  240   3 stacks + 48
+Bookshelf                              201   3 stacks + 9
+Spruce fence gate                      192   3 stacks
+Item frame                             170   2 stacks + 42
+Chain                                  161   2 stacks + 33
+Flower pot                             160   2 stacks + 32
+Blue concrete                          142   2 stacks + 14
+Spruce fence                           128   2 stacks
+Yellow concrete                        116   1 stack + 52
+Purple concrete                        114   1 stack + 50
+Purple wool                             89   1 stack + 25
+Red wool                                88   1 stack + 24
+Yellow wool                             88   1 stack + 24
+Blue wool                               87   1 stack + 23
+Hopper                                  84   1 stack + 20
+Stripped birch log                      81   1 stack + 17
+Comparator                              72   1 stack + 8
+Repeater                                72   1 stack + 8
+Chiseled stone bricks                   61   61
+Dark prismarine                         61   61
+Brown terracotta                        60   60
+Stone brick stairs                      55   55
+Orange concrete                         53   53
+Pink concrete                           53   53
+Magenta concrete                        52   52
+Smooth stone                            52   52
+Dark oak planks                         51   51
+Lectern                                 50   50
+Light blue concrete                     47   47
+Composter                               41   41
+Crafter                                 37   37
+Green concrete                          33   33
+Tuff brick stairs                       33   33
+Allium                                  32   32
+Azure bluet                             32   32
+Blue orchid                             32   32
+Oxeye daisy                             32   32
+Red tulip                               32   32
+Bricks                                  21   21
+Hay block                               21   21
+Prismarine bricks                       21   21
+Purpur block                            21   21
+Fletching table                         20   20
+Cobbled deepslate stairs                16   16
+Cyan stained glass                      16   16
+Cartography table                       15   15
+Cauldron                                15   15
+Smithing table                          15   15
+Spruce door                             14   14
+Blast furnace                           13   13
+Polished deepslate slab                 12   12
+Grindstone                              10   10
+Ladder                                   9   9
+Polished andesite stairs                 8   8
+Azalea leaves                            5   5
+Brewing stand                            5   5
+Mud                                      5   5
+Stonecutter                              5   5
+Barrel                                   4   4
+Blue ice                                 4   4
+Spruce trapdoor                          2   2
+Acacia leaves                            1   1
+Acacia log                               1   1
+Acacia planks                            1   1
+Amethyst block                           1   1
+Ancient debris                           1   1
+Bamboo planks                            1   1
+Basalt                                   1   1
+Birch leaves                             1   1
+Birch log                                1   1
+Birch planks                             1   1
+Black concrete                           1   1
+Black wool                               1   1
+Blackstone                               1   1
+Brown concrete                           1   1
+Brown wool                               1   1
+Cherry leaves                            1   1
+Cherry log                               1   1
+Cherry planks                            1   1
+Chiseled tuff                            1   1
+Chiseled tuff bricks                     1   1
+Clay                                     1   1
+Coal block                               1   1
+Coal ore                                 1   1
+Coarse dirt                              1   1
+Cobblestone                              1   1
+Cobblestone slab                         1   1
+Cobblestone stairs                       1   1
+Copper ore                               1   1
+Crafting table                           1   1
+Crimson nylium                           1   1
+Crimson planks                           1   1
+Crimson stem                             1   1
+Cut red sandstone                        1   1
+Cut sandstone                            1   1
+Cyan concrete                            1   1
+Cyan wool                                1   1
+Dark oak leaves                          1   1
+Dark oak slab                            1   1
+Dark oak stairs                          1   1
+Deepslate                                1   1
+Deepslate brick slab                     1   1
+Deepslate coal ore                       1   1
+Deepslate copper ore                     1   1
+Deepslate diamond ore                    1   1
+Deepslate emerald ore                    1   1
+Deepslate gold ore                       1   1
+Deepslate iron ore                       1   1
+Deepslate lapis ore                      1   1
+Deepslate redstone ore                   1   1
+Diamond block                            1   1
+Diamond ore                              1   1
+Diorite                                  1   1
+Dispenser                                1   1
+Dried kelp block                         1   1
+Dripstone block                          1   1
+Dropper                                  1   1
+Emerald block                            1   1
+Emerald ore                              1   1
+End stone                                1   1
+End stone bricks                         1   1
+Flowering azalea leaves                  1   1
+Glowstone                                1   1
+Gold ore                                 1   1
+Granite                                  1   1
+Grass block                              1   1
+Gravel                                   1   1
+Gray concrete                            1   1
+Gray wool                                1   1
+Green wool                               1   1
+Honey block                              1   1
+Iron block                               1   1
+Iron ore                                 1   1
+Jungle leaves                            1   1
+Jungle log                               1   1
+Jungle planks                            1   1
+Lapis block                              1   1
+Lapis ore                                1   1
+Light blue wool                          1   1
+Light gray concrete                      1   1
+Light gray wool                          1   1
+Lime concrete                            1   1
+Lime wool                                1   1
+Magenta wool                             1   1
+Mangrove leaves                          1   1
+Mangrove log                             1   1
+Mangrove planks                          1   1
+Mangrove roots                           1   1
+Melon                                    1   1
+Mossy cobblestone                        1   1
+Mossy stone bricks                       1   1
+Mud bricks                               1   1
+Muddy mangrove roots                     1   1
+Nether bricks                            1   1
+Nether gold ore                          1   1
+Nether quartz ore                        1   1
+Nether wart block                        1   1
+Netherrack                               1   1
+Note block                               1   1
+Oak leaves                               1   1
+Oak log                                  1   1
+Oak planks                               1   1
+Oak slab                                 1   1
+Oak stairs                               1   1
+Oak trapdoor                             1   1
+Obsidian                                 1   1
+Orange wool                              1   1
+Oxidized copper                          1   1
+Packed ice                               1   1
+Packed mud                               1   1
+Pink wool                                1   1
+Podzol                                   1   1
+Polished granite                         1   1
+Prismarine                               1   1
+Pumpkin                                  1   1
+Quartz block                             1   1
+Quartz bricks                            1   1
+Quartz pillar                            1   1
+Raw copper block                         1   1
+Raw gold block                           1   1
+Raw iron block                           1   1
+Red nether bricks                        1   1
+Red sand                                 1   1
+Red sandstone                            1   1
+Redstone block                           1   1
+Redstone lamp                            1   1
+Redstone ore                             1   1
+Rooted dirt                              1   1
+Sand                                     1   1
+Sandstone                                1   1
+Sandstone slab                           1   1
+Sandstone stairs                         1   1
+Scaffolding                              1   1
+Sea lantern                              1   1
+Shroomlight                              1   1
+Slime block                              1   1
+Smooth red sandstone                     1   1
+Smooth sandstone                         1   1
+Smooth stone slab                        1   1
+Snow block                               1   1
+Soul sand                                1   1
+Soul soil                                1   1
+Spruce leaves                            1   1
+Spruce log                               1   1
+Sticky piston                            1   1
+Stone brick slab                         1   1
+Stone slab                               1   1
+Stone stairs                             1   1
+Stripped acacia log                      1   1
+Stripped cherry log                      1   1
+Stripped dark oak log                    1   1
+Stripped jungle log                      1   1
+Stripped mangrove log                    1   1
+Stripped oak log                         1   1
+Stripped spruce log                      1   1
+Target                                   1   1
+Terracotta                               1   1
+Tinted glass                             1   1
+Tuff                                     1   1
+Warped nylium                            1   1
+Warped planks                            1   1
+Warped stem                              1   1
+Warped wart block                        1   1
+Waxed chiseled copper                    1   1
+Waxed copper block                       1   1
+Waxed copper bulb                        1   1
+Waxed copper grate                       1   1
+Waxed cut copper                         1   1
+Waxed cut copper slab                    1   1
+Waxed cut copper stairs                  1   1
+White terracotta                         1   1
+
+PART 2: EVERYTHING, WHOLE BUILD
+
+ITEM                                 COUNT   STACKS              MOD
+--------------------------------------------------------------------------------
+Smooth white sandstone               45645   713 stacks + 13     Biomes O' Plenty
+Blackstone tiles                     31979   499 stacks + 43     Supplementaries
+Polished blackstone                  28546   446 stacks + 2
+Cut white sandstone                  26937   420 stacks + 57     Biomes O' Plenty
+Blackstone tile stairs                6480   101 stacks + 16     Supplementaries
+Umbran planks                         5395   84 stacks + 19      Biomes O' Plenty
+Chest                                 4120   64 stacks + 24
+Cut white sandstone slab              3908   61 stacks + 4       Biomes O' Plenty
+Smooth stone                          3899   60 stacks + 59
+Polished blackstone bricks            3375   52 stacks + 47
+Smooth stone slab                     3292   51 stacks + 28
+Blackstone tile slab                  3085   48 stacks + 13      Supplementaries
+Hopper                                3020   47 stacks + 12
+Pink stained glass                    2747   42 stacks + 59
+Stone lamp                            2133   33 stacks + 21      Supplementaries
+Gray stained glass                    1850   28 stacks + 58
+Magenta stained glass                 1624   25 stacks + 24
+Redstone dust                         1383   21 stacks + 39
+Glass                                 1168   18 stacks + 16
+Chiseled white sandstone              1109   17 stacks + 21      Biomes O' Plenty
+Crying obsidian                       1002   15 stacks + 42
+White stained glass                   1001   15 stacks + 41
+Mud                                    737   11 stacks + 33
+Chain                                  735   11 stacks + 31
+Red concrete                           626   9 stacks + 50
+Smooth white sandstone stairs          619   9 stacks + 43       Biomes O' Plenty
+Polished blackstone stairs             566   8 stacks + 54
+Umbran stairs                          519   8 stacks + 7        Biomes O' Plenty
+Comparator                             500   7 stacks + 52
+Repeater                               463   7 stacks + 15
+Redstone torch                         450   7 stacks + 2
+Moss block                             382   5 stacks + 62
+White sandstone wall                   379   5 stacks + 59       Biomes O' Plenty
+Stone                                  378   5 stacks + 58
+Polished blackstone slab               362   5 stacks + 42
+Flowering azalea leaves                297   4 stacks + 41
+Observer                               290   4 stacks + 34
+White concrete                         243   3 stacks + 51
+Stripped umbran wood                   216   3 stacks + 24       Biomes O' Plenty
+Azalea leaves                          198   3 stacks + 6
+Red stained glass                      144   2 stacks + 16
+Blue concrete                          130   2 stacks + 2
+Umbran slab                            129   2 stacks + 1        Biomes O' Plenty
+Umbran fence                           128   2 stacks            Biomes O' Plenty
+Scaffolding                            114   1 stack + 50
+Barrel                                 108   1 stack + 44
+Flower pot                             100   1 stack + 36
+Flowering azalea                        97   1 stack + 33
+Light blue stained glass                72   1 stack + 8
+Orange terracotta                       70   1 stack + 6
+Umbran sign                             67   4 stacks + 3        Biomes O' Plenty
+Magenta concrete                        59   59
+Dark prismarine                         58   58
+Dispenser                               50   50
+Piston                                  50   50
+Redstone block                          50   50
+Redstone lamp                           50   50
+Purple concrete                         46   46
+Item frame                              45   45
+Light blue concrete                     34   34
+Bookshelf                               29   29
+Ladder                                  28   28
+Red banner                              26   1 stack + 10
+Armor stand                             20   1 stack + 4
+Umbran door                             14   14                  Biomes O' Plenty
+Gold block                              12   12
+Yellow glazed terracotta                12   12
+Blue ice                                11   11
+Orange concrete                         10   10
+Pink banner                             10   10
+Yellow concrete                         10   10
+Soul sand                                9   9
+Yellow stained glass                     9   9
+Black banner                             8   8
+Moss carpet                              8   8
+Amethyst block                           7   7
+Oak sign                                 7   7
+Blast furnace                            6   6
+Ender chest                              6   6
+Oak log                                  6   6
+Polished blackstone brick wall           6   6
+Lime stained glass                       5   5
+Anvil                                    4   4
+Blue banner                              4   4
+Crafting table                           4   4
+Furnace                                  4   4
+Light blue banner                        4   4
+Magenta banner                           4   4
+Orange banner                            4   4
+Purple banner                            4   4
+Smithing table                           4   4
+Smoker                                   4   4
+Yellow banner                            4   4
+Brewing stand                            3   3
+Grindstone                               3   3
+Lily pad                                 3   3
+Stonecutter                              3   3
+Azalea                                   2   2
+Cartography table                        2   2
+Cauldron                                 2   2
+Crimson fungus                           2   2
+Fern                                     2   2
+Lectern                                  2   2
+Loom                                     2   2
+Warped fungus                            2   2
+Campfire                                 1   1
+Enchanting table                         1   1
+Stone button                             1   1
+
+Water source blocks: 178

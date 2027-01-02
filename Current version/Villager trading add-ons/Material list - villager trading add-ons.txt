@@ -1,0 +1,56 @@
+VILLAGER TRADING ADD-ONS FOR THE GRAND STORAGE HALL 112: MATERIAL LIST
+
+Counted from the add-on files. The four side files together are the same as the "all 160 stalls" file.
+
+STALLS
+
+North side    40 librarians
+East side     15 armorers, 15 toolsmiths, 10 weaponsmiths
+South side    20 fletchers, 15 leatherworkers, 5 farmers
+West side     15 cartographers, 10 librarians, 5 masons, 5 fishermen, 5 clerics
+
+ITEM                                NORTH   EAST  SOUTH   WEST     ALL   MOD
+----------------------------------------------------------------------------------------
+Umbran planks                         912    912    912    912    3648   Biomes O' Plenty
+Smooth white sandstone                656    716    656    656    2684   Biomes O' Plenty
+Blackstone tile stairs                654    655    655    656    2620   Supplementaries
+Blackstone tiles                      192    192    192    192     768   Supplementaries
+Polished blackstone                   104    144    104    104     456
+Umbran slab                            84     84     84     84     336   Biomes O' Plenty
+White wool                             80     80     80     80     320
+Stone lamp                             60     60     60     60     240   Supplementaries
+Bookshelf                             160      0      0     40     200
+Umbran fence gate                      48     48     48     48     192   Biomes O' Plenty
+Chest                                  40     40     40     40     160
+Flower pot                             40     40     40     40     160
+Pink stained glass                     40     40     40     40     160
+Umbran sign                            40     40     40     40     160   Biomes O' Plenty
+Stripped umbran wood                   32     32     32     32     128   Biomes O' Plenty
+Purple wool                             0      0      0     88      88
+Red wool                                0      0     87      0      87
+Yellow wool                             0     87      0      0      87
+Blue wool                              86      0      0      0      86
+Stripped birch log                      0      0     80      0      80
+Brown terracotta                        0      0     60      0      60
+Dark prismarine                         0      0      0     60      60
+Polished blackstone bricks              0     60      0      0      60
+Lectern                                40      0      0     10      50
+Allium                                  8      8      8      8      32
+Azure bluet                             8      8      8      8      32
+Blue orchid                             8      8      8      8      32
+Oxeye daisy                             8      8      8      8      32
+Red tulip                               8      8      8      8      32
+Bricks                                  0      0      0     20      20
+Fletching table                         0      0     20      0      20
+Hay block                               0      0     20      0      20
+Prismarine bricks                       0      0      0     20      20
+Purpur block                            0      0      0     20      20
+Blast furnace                           0     15      0      0      15
+Cartography table                       0      0      0     15      15
+Cauldron                                0      0     15      0      15
+Smithing table                          0     15      0      0      15
+Grindstone                              0     10      0      0      10
+Barrel                                  0      0      0      5       5
+Brewing stand                           0      0      0      5       5
+Composter                               0      0      5      0       5
+Stonecutter                             0      0      0      5       5

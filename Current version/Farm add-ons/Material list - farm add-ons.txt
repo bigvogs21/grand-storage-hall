@@ -1,0 +1,57 @@
+FARM ADD-ONS FOR THE GRAND STORAGE HALL 112: MATERIAL LIST
+
+Counted from the add-on files. The four type files together are the same as the "all 20 rows" file.
+
+ALL ROWS (paper 8, sticks 8, melons 2, pumpkins 2)
+
+ITEM                               PAPER    STICKS    MELONS  PUMPKINS    ALL 20   MOD
+----------------------------------------------------------------------------------------------------
+Blackstone tiles                   25856     25856      7435      7475     66622   Supplementaries
+Umbran planks                       6240      6112      1928      1928     16208   Biomes O' Plenty
+Smooth white sandstone              5564      5558      1144      1146     13412   Biomes O' Plenty
+Glass                               5840      5840       860       860     13400
+Dirt                                1920      1920       868       868      5576
+Piston                              1920      1920       420       420      4680
+Polished blackstone                 1552      1552       388       388      3880
+Redstone dust                       1104      1104       482       462      3152
+Bamboo                                 0      1920         0         0      1920
+Sugar cane                          1920         0         0         0      1920
+Stone lamp                           548       554       137       135      1374   Supplementaries
+Observer                             128       256       448       448      1280
+Water source (bucket)                224       224        92        92       632
+Melon seeds                            0         0       448         0       448
+Pumpkin seeds                          0         0         0       448       448
+Umbran sign                          144       144        60        60       408   Biomes O' Plenty
+Hopper                                32        32         8        12        84
+Chest                                 32        32         8         8        80
+Comparator                            32        32         8         0        72
+Repeater                              32        32         8         0        72
+Composter                             16        16         4         0        36
+Crafter                               16        16         4         0        36
+
+ONE SINGLE ROW
+
+ITEM                               PAPER    STICKS    MELONS  PUMPKINS   MOD
+----------------------------------------------------------------------------------------------------
+Blackstone tiles                    3232      3232      3717      3738   Supplementaries
+Umbran planks                        780       764       964       964   Biomes O' Plenty
+Smooth white sandstone               694       694       572       576   Biomes O' Plenty
+Glass                                730       730       430       430
+Dirt                                 240       240       434       434
+Piston                               240       240       210       210
+Polished blackstone                  194       194       194       194
+Redstone dust                        138       138       241       231
+Observer                              16        32       224       224
+Stone lamp                            70        70        69        64   Supplementaries
+Bamboo                                 0       240         0         0
+Sugar cane                           240         0         0         0
+Melon seeds                            0         0       224         0
+Pumpkin seeds                          0         0         0       224
+Water source (bucket)                 28        28        46        46
+Umbran sign                           18        18        30        30   Biomes O' Plenty
+Hopper                                 4         4         4         6
+Chest                                  4         4         4         4
+Comparator                             4         4         4         0
+Repeater                               4         4         4         0
+Composter                              2         2         2         0
+Crafter                                2         2         2         0
